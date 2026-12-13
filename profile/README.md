@@ -103,13 +103,17 @@ make
 | Plumlang for VS Code | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=plum-lang.plum-lang) |
 | Plumlang for VSCodium, Cursor, Windsurf | [Open VSX](https://open-vsx.org/extension/plum-lang/plum-lang) (verified publisher) |
 | Emacs, Sublime Text, JetBrains IDEs | [plum-mode](https://github.com/plumlang/plum-mode), [sublime-plum](https://github.com/plumlang/sublime-plum), [jetbrains-plum](https://github.com/plumlang/jetbrains-plum) |
-| `@plumlang/tree-sitter-plum` | [npm](https://www.npmjs.com/package/@plumlang/tree-sitter-plum) |
+| Tree-sitter grammar | [npm](https://www.npmjs.com/package/@plumlang/tree-sitter-plum) `@plumlang/tree-sitter-plum`, [crates.io](https://crates.io/crates/tree-sitter-plumlang) `tree-sitter-plumlang`, [PyPI](https://pypi.org/project/tree-sitter-plum/) `tree-sitter-plum` |
 | `@plumlang/highlightjs-plum` | [npm](https://www.npmjs.com/package/@plumlang/highlightjs-plum), [jsDelivr](https://cdn.jsdelivr.net/npm/@plumlang/highlightjs-plum/dist/plum.min.js) |
 | `pygments-plum` | [PyPI](https://pypi.org/project/pygments-plum/) |
 | `@plumlang/plumlang` (WebAssembly) | [npm](https://www.npmjs.com/package/@plumlang/plumlang) |
 | `plum` | [Homebrew tap](https://github.com/plumlang/homebrew-tap): `brew install plumlang/tap/plum` |
 | `plum` (container) | [Docker Hub](https://hub.docker.com/r/elixpo/plumlang): `elixpo/plumlang`, also `ghcr.io/plumlang/plum` |
-| `setup-plum` | GitHub Actions: `uses: plumlang/setup-plum@v1` |
+| `plum` (version managers) | [aqua / mise](https://github.com/aquaproj/aqua-registry/tree/main/pkgs/plumlang/plumlang): `mise use aqua:plumlang/plumlang`; [asdf plugin](https://github.com/plumlang/asdf-plumlang): `asdf plugin add plumlang https://github.com/plumlang/asdf-plumlang` |
+| `setup-plum` | [GitHub Marketplace](https://github.com/marketplace/actions/setup-plumlang): `uses: plumlang/setup-plum@v1` |
+| pre-commit hooks | `plum-fmt` and `plum-check` in [plumlang](https://github.com/plumlang/plumlang/blob/main/docs/pre-commit.md) |
+
+In review: [nixpkgs](https://github.com/NixOS/nixpkgs/pull/592489) (`nix profile install nixpkgs#plum`), [winget](https://github.com/microsoft/winget-pkgs/pull/490397) (`winget install Elixpo.Plumlang`), [Zed's extension gallery](https://github.com/zed-industries/extensions/pull/8431), [Helix](https://github.com/helix-editor/helix/pull/16493), [Sublime Text's Package Control](https://github.com/sublimehq/package_control_channel/pull/9710), the JetBrains Marketplace, the [asdf plugin list](https://github.com/asdf-vm/asdf-plugins/pull/1203) and [Attempt This Online](https://github.com/attempt-this-online/attempt-this-online/pull/176).
 
 Editors and integrations, with setup steps: [plum.elixpo.com/docs/ecosystem](https://plum.elixpo.com/docs/ecosystem/).
 
