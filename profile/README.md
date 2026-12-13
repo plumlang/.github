@@ -60,6 +60,7 @@ app.listen(8080)
 | [plumlang](https://github.com/plumlang/plumlang) | The language: compiler, virtual machine, standard library, language server, specification, and tests. The main repository. |
 | [plum.elixpo](https://github.com/plumlang/plum.elixpo) | The website at [plum.elixpo.com](https://plum.elixpo.com): documentation, packages, and the browser playground. |
 | [registry](https://github.com/plumlang/registry) | Orchard, the package index behind `plum add` and `plum publish`. |
+| [packages](https://github.com/plumlang/packages) | Packages kept by the project, one directory each, published on Orchard (`slugify` first). |
 | [branding](https://github.com/plumlang/branding) | Logos, icons, colours, and the VS Code extension. |
 | [tree-sitter-plum](https://github.com/plumlang/tree-sitter-plum) | The Tree-sitter grammar, for highlighting in Neovim, Helix, Zed and other editors. |
 | [zed-plum](https://github.com/plumlang/zed-plum) | The Zed extension. |
