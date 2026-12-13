@@ -114,7 +114,7 @@ make
 | `setup-plum` | [GitHub Marketplace](https://github.com/marketplace/actions/setup-plumlang): `uses: plumlang/setup-plum@v1` |
 | pre-commit hooks | `plum-fmt` and `plum-check` in [plumlang](https://github.com/plumlang/plumlang/blob/main/docs/pre-commit.md) |
 
-In review: [nixpkgs](https://github.com/NixOS/nixpkgs/pull/592489) (`nix profile install nixpkgs#plum`), [winget](https://github.com/microsoft/winget-pkgs/pull/490397) (`winget install Elixpo.Plumlang`), [Zed's extension gallery](https://github.com/zed-industries/extensions/pull/8431), [Helix](https://github.com/helix-editor/helix/pull/16493), [Sublime Text's Package Control](https://github.com/sublimehq/package_control_channel/pull/9710), the JetBrains Marketplace, the [asdf plugin list](https://github.com/asdf-vm/asdf-plugins/pull/1203) and [Attempt This Online](https://github.com/attempt-this-online/attempt-this-online/pull/176).
+In review: [nixpkgs](https://github.com/NixOS/nixpkgs/pull/592489) (`nix profile install nixpkgs#plum`), [winget](https://github.com/microsoft/winget-pkgs/pull/490397) (`winget install Elixpo.Plumlang`), [Zed's extension gallery](https://github.com/zed-industries/extensions/pull/8431), [Helix](https://github.com/helix-editor/helix/pull/16493), [Sublime Text's Package Control](https://github.com/sublimehq/package_control_channel/pull/9710), the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/37310-plumlang), the [asdf plugin list](https://github.com/asdf-vm/asdf-plugins/pull/1203) and [Attempt This Online](https://github.com/attempt-this-online/attempt-this-online/pull/176).
 
 Editors and integrations, with setup steps: [plum.elixpo.com/docs/ecosystem](https://plum.elixpo.com/docs/ecosystem/).
 
